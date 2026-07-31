@@ -1,0 +1,6 @@
+{
+  "name": "NetIntel Domain & IP Analyzer",
+  "description": "Cybersecurity & network analysis tool providing IP address resolution, DNS records, ISP/ASN lookup, hosting location, and WHOIS query.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
